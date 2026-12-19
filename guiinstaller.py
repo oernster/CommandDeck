@@ -47,6 +47,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from guiinstallercredits import OPEN_SOURCE_CREDITS
 from guiinstallercss import DARK_QSS, LIGHT_QSS
 
 APP_NAME = "Command Deck"
@@ -798,7 +799,11 @@ class InstallerWindow(QMainWindow):
         product_text = read_product_license_text()
 
         combined = (
-            installer_text
+            OPEN_SOURCE_CREDITS
+            + "\n\n"
+            + LICENSE_DIVIDER
+            + "\n\n"
+            + installer_text
             + "\n\n"
             + LICENSE_DIVIDER
             + "\n\n"
