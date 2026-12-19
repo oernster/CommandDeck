@@ -21,9 +21,9 @@ the coverage measurement over the backend application and the 100% floor, by
 line AND branch. mypy runs in strict mode, set in `pyproject.toml`. There is no
 CI, so run all four and read the exit code of each.
 
-**All four pass.** Measured on 2026-10-03: black and flake8 clean, mypy clean
+**All four pass.** Measured on 2026-12-19: black and flake8 clean, mypy clean
 in strict mode over 35 files, 186 tests passed at 100% line and branch
-coverage in 20 seconds on Windows.
+coverage in 18 seconds on Windows.
 
 **Read the exit code, never the text.** The run prints the coverage table then
 one summary line. That line reads "passed" even when the coverage floor

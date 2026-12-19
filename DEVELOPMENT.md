@@ -149,7 +149,7 @@ Command Deck ships a self-contained Windows runtime executable and a GUI install
 The repository-root [`VERSION`](VERSION) file is the single source of truth: one line holding the version and nothing else. Every consumer reads it rather than keeping a copy:
 
 - the backend, through [`backend/app/version.py`](backend/app/version.py:1), which falls back to `0.0.0-dev` when no VERSION file can be read;
-- the installer, through [`get_backend_version()`](guiinstaller.py:83), for its subtitle line, its prompts and the Add/Remove Programs entry;
+- the installer, through [`get_backend_version()`](guiinstaller.py:84), for its subtitle line, its prompts and the Add/Remove Programs entry;
 - the build scripts, through [`read_version()`](buildexe.py:27), which stops the build when VERSION is missing or empty;
 - `pyproject.toml`, whose version is dynamic and read from the same file.
 

@@ -129,6 +129,6 @@ The first builds `CommandDeck.exe`; the second builds `CommandDeckInstaller.exe`
 
 ## Licence
 
-Command Deck is released under the GNU General Public License v3.0; see [LICENSE](LICENSE). The installer's About dialog also shows [INSTALLER_LICENSE](INSTALLER_LICENSE), the LGPL-3.0 text covering its PySide6 interface.
+Command Deck is released under the GNU General Public License v3.0; see [LICENSE](LICENSE). The installer's About dialog opens with the open source credits for both the application and the installer, each library named with its licence, then shows [INSTALLER_LICENSE](INSTALLER_LICENSE), the LGPL-3.0 text covering its PySide6 interface, followed by the application's own licence.
 
 A commercial licence is available for uses the GPL does not suit: see [commercial licensing](https://ernster.dev/commercial-licensing.html).
